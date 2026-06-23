@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banavath Lahari | AI & Data Science Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Banavath Lahari, a B.Tech Artificial Intelligence & Data Science student. Exploring machine learning, deep learning, and data analysis.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- 3D Canvas Background -->
+    <canvas id="canvas-3d"></canvas>
+
+    <!-- Header Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-bracket">&lt;</span>BL<span class="logo-bracket">/&gt;</span>
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active" data-section="home">Home</a>
+                <a href="#about" class="nav-link" data-section="about">About</a>
+                <a href="#education" class="nav-link" data-section="education">Education</a>
+                <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+                <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+                <a href="#certifications" class="nav-link" data-section="certifications">Certifications</a>
+                <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+            </nav>
+            <div class="nav-cta">
+                <a href="#resume" class="btn btn-outline btn-sm">Resume</a>
+            </div>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main>
+        <!-- Section 1: Home -->
+        <section id="home" class="section hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="badge-container">
+                        <span class="hero-badge">AI & Data Science Student</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="highlight">Banavath Lahari</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        I specialize in <span class="typing-text" id="typing-text"></span><span class="cursor">|</span>
+                    </h2>
+                    <p class="hero-desc">
+                        A passionate B.Tech student exploring the frontiers of Machine Learning, Deep Learning, and Data
+                        Analysis. Creating intelligent solutions to solve real-world challenges.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>View Projects</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-profile-container glass-card">
+                        <div class="hero-profile-frame">
+                            <img src="lahari_img.jpeg" alt="Banavath Lahari" class="hero-profile-img">
+                            <div class="hero-frame-glow"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll Down</span>
+                <div class="mouse-icon">
+                    <div class="wheel"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: About -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Who I Am</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="header-line"></div>
+                </div>
+                <div class="about-grid">
+                    <!-- Left Column: Stats Grid -->
+                    <div class="about-stats-grid">
+                        <div class="stat-card glass-card">
+                            <div class="stat-icon purple-glow"><i class="fa-solid fa-graduation-cap"></i></div>
+                            <div class="stat-number">2026</div>
+                            <div class="stat-label">Expected Graduation</div>
+                        </div>
+                        <div class="stat-card glass-card">
+                            <div class="stat-icon blue-glow"><i class="fa-solid fa-code-branch"></i></div>
+                            <div class="stat-number">1+</div>
+                            <div class="stat-label">Core Projects</div>
+                        </div>
+                        <div class="stat-card glass-card">
+                            <div class="stat-icon purple-glow"><i class="fa-solid fa-certificate"></i></div>
+                            <div class="stat-number">5</div>
+                            <div class="stat-label">Major Certifications</div>
+                        </div>
+                        <div class="stat-card glass-card">
+                            <div class="stat-icon blue-glow"><i class="fa-solid fa-terminal"></i></div>
+                            <div class="stat-number">3+</div>
+                            <div class="stat-label">Programming Languages</div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: About Description -->
+                    <div class="about-info glass-card">
+                        <h3>Passionate AI & Data Science Engineer</h3>
+                        <p>
+                            Currently pursuing my Bachelor of Technology in <strong>Artificial Intelligence & Data
+                                Science</strong> at Velagapudi Ramakrishna Siddhartha Engineering College (Expected
+                            2026).
+                        </p>
+                        <p>
+                            I possess a strong foundation in computer science and data-driven intelligence. My
+                            academic
+                            journey is fueled by a curiosity for how algorithms can extract patterns from raw data,
+                            interpret visual information, and drive automated decision-making.
+                        </p>
+                        <p>
+                            With hands-on experience in building deep learning models, analyzing complex datasets,
+                            and
+                            writing efficient code, I am dedicated to constructing applications that combine
+                            engineering
+                            rigor with modern AI capabilities.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Education -->
+        <section id="education" class="section education-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">My Academic Journey</span>
+                    <h2 class="section-title">Education</h2>
+                    <div class="header-line"></div>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item left-item">
+                        <div class="timeline-badge purple-glow"><i class="fa-solid fa-university"></i></div>
+                        <div class="timeline-card glass-card">
+                            <span class="timeline-date">2022 - 2026 (Expected)</span>
+                            <h3>B.Tech in Artificial Intelligence & Data Science</h3>
+                            <h4 class="timeline-institution">Velagapudi Ramakrishna Siddhartha Engineering College</h4>
+                            <p class="timeline-description">
+                                Actively learning cutting-edge technologies in data science, predictive analytics, deep
+                                learning architectures, computer vision, and database management systems. Immersed in
+                                projects that apply statistics and advanced neural networks to address complex domains.
+                            </p>
+                            <div class="academic-focus">
+                                <span><i class="fa-regular fa-star"></i> Machine Learning</span>
+                                <span><i class="fa-regular fa-star"></i> Neural Networks</span>
+                                <span><i class="fa-regular fa-star"></i> Data Visualization</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Skills -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">What I Do</span>
+                    <h2 class="section-title">Skills & Expertise</h2>
+                    <div class="header-line"></div>
+                </div>
+                <div class="skills-grid">
+                    <div class="skills-category glass-card">
+                        <h3><i class="fa-solid fa-code text-purple"></i> Programming Languages</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Python</span>
+                                    <span>Advanced</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill purple-fill" data-progress="90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Java</span>
+                                    <span>Intermediate</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill blue-fill" data-progress="75%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>C Programming</span>
+                                    <span>Intermediate</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill purple-fill" data-progress="70%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skills-category glass-card">
+                        <h3><i class="fa-solid fa-chart-line text-blue"></i> Data Science & ML</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Machine Learning</span>
+                                    <span>Advanced</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill blue-fill" data-progress="85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Data Analysis</span>
+                                    <span>Advanced</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill purple-fill" data-progress="88%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>NumPy & Pandas</span>
+                                    <span>Advanced</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill blue-fill" data-progress="85%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skills-category glass-card">
+                        <h3><i class="fa-solid fa-sliders text-purple"></i> Libraries & Tools</h3>
+                        <div class="skills-tags">
+                            <span class="skill-tag"><i class="fa-brands fa-git-alt"></i> GitHub</span>
+                            <span class="skill-tag"><i class="fa-solid fa-cube"></i> TensorFlow</span>
+                            <span class="skill-tag"><i class="fa-solid fa-layer-group"></i> Keras</span>
+                            <span class="skill-tag"><i class="fa-solid fa-eye"></i> OpenCV</span>
+                            <span class="skill-tag"><i class="fa-solid fa-calculator"></i> NumPy</span>
+                            <span class="skill-tag"><i class="fa-solid fa-table"></i> Pandas</span>
+                            <span class="skill-tag"><i class="fa-solid fa-microchip"></i> Deep Learning</span>
+                            <span class="skill-tag"><i class="fa-solid fa-images"></i> Image Processing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Projects -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">My Work</span>
+                    <h2 class="section-title">Projects</h2>
+                    <div class="header-line"></div>
+                </div>
+                <div class="project-featured glass-card">
+                    <div class="project-media">
+                        <div class="plant-visualizer">
+                            <div class="scanning-beam"></div>
+                            <div class="chili-leaf-mock">
+                                <svg viewBox="0 0 100 100" class="leaf-svg">
+                                    <path
+                                        d="M50 15 C30 35 15 50 30 75 C40 85 50 90 50 90 C50 90 60 85 70 75 C85 50 70 35 50 15 Z"
+                                        fill="#10b981" fill-opacity="0.2" stroke="#10b981" stroke-width="2" />
+                                    <path d="M50 15 L50 90" stroke="#10b981" stroke-width="1.5"
+                                        stroke-dasharray="2,2" />
+                                    <path d="M50 35 C40 45 40 45 35 48" stroke="#10b981" stroke-width="1" />
+                                    <path d="M50 50 C40 60 40 60 30 65" stroke="#10b981" stroke-width="1" />
+                                    <path d="M50 65 C40 75 40 75 35 78" stroke="#10b981" stroke-width="1" />
+                                    <path d="M50 35 C60 45 60 45 65 48" stroke="#10b981" stroke-width="1" />
+                                    <path d="M50 50 C60 60 60 60 70 65" stroke="#10b981" stroke-width="1" />
+                                    <path d="M50 65 C60 75 60 75 65 78" stroke="#10b981" stroke-width="1" />
+                                    <circle cx="50" cy="50" r="4" fill="#ef4444" class="disease-point-1" />
+                                    <circle cx="38" cy="62" r="3" fill="#f59e0b" class="disease-point-2" />
+                                    <circle cx="62" cy="55" r="5" fill="#ef4444" class="disease-point-3" />
+                                </svg>
+                            </div>
+                            <div class="detection-overlay">
+                                <div class="det-box">
+                                    <span class="det-label">Target: Chili Leaf</span>
+                                    <span class="det-status status-danger">Disease Detected: Leaf Spot (94.2%)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-tag">Featured Project</span>
+                        <h3>Automated Identification and Prevention of Chili Plant Diseases</h3>
+                        <p class="project-description">
+                            Developed a Convolutional Neural Network (CNN) based system utilizing image processing and
+                            deep learning methodologies. The application detects and identifies leaf diseases in chili
+                            crops, offering automated prevention steps to boost agricultural output.
+                        </p>
+                        <div class="project-details-list">
+                            <div class="detail-pill"><i class="fa-solid fa-microchip"></i> CNN Model</div>
+                            <div class="detail-pill"><i class="fa-solid fa-eye"></i> Image Processing</div>
+                            <div class="detail-pill"><i class="fa-solid fa-leaf"></i> Agriculture Tech</div>
+                        </div>
+                        <div class="tech-used">
+                            <span>Python</span>
+                            <span>TensorFlow</span>
+                            <span>Keras</span>
+                            <span>OpenCV</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-primary btn-sm"><i class="fa-brands fa-github"></i>
+                                Repository</a>
+                            <a href="#" class="btn btn-outline btn-sm"><i class="fa-solid fa-up-right-from-square"></i>
+                                Project Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Certifications -->
+        <section id="certifications" class="section certifications-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Credentials</span>
+                    <h2 class="section-title">Certifications</h2>
+                    <div class="header-line"></div>
+                </div>
+                <div class="cert-grid">
+                    <div class="cert-card glass-card">
+                        <div class="cert-icon purple-glow"><i class="fa-solid fa-robot"></i></div>
+                        <h3>UiPath Certification</h3>
+                        <p class="cert-org">Robotic Process Automation (RPA)</p>
+                        <p class="cert-text">Accredited in workflow design, screen scraping, and document automation
+                            processes.</p>
+                        <div class="cert-footer">
+                            <span class="badge">Credential Verified</span>
+                        </div>
+                    </div>
+
+                    <div class="cert-card glass-card">
+                        <div class="cert-icon blue-glow"><i class="fa-solid fa-network-wired"></i></div>
+                        <h3>Cisco Certification</h3>
+                        <p class="cert-org">Cisco Networking Academy</p>
+                        <p class="cert-text">Certified knowledge in networking foundations, routing, switching, and
+                            cybersecurity concepts.</p>
+                        <div class="cert-footer">
+                            <span class="badge">Credential Verified</span>
+                        </div>
+                    </div>
+
+                    <div class="cert-card glass-card">
+                        <div class="cert-icon purple-glow"><i class="fa-brands fa-ibm"></i></div>
+                        <h3>IBM Certification</h3>
+                        <p class="cert-org">IBM Skills Academy</p>
+                        <p class="cert-text">Equipped with specialized education in cloud infrastructure, cognitive AI
+                            tools, and databases.</p>
+                        <div class="cert-footer">
+                            <span class="badge">Credential Verified</span>
+                        </div>
+                    </div>
+
+                    <div class="cert-card glass-card">
+                        <div class="cert-icon blue-glow"><i class="fa-solid fa-chart-pie"></i></div>
+                        <h3>Coursera Data Analytics</h3>
+                        <p class="cert-org">Google Data Analytics Professional</p>
+                        <p class="cert-text">Comprehensive training on data cleaning, analysis, visualization, SQL, and
+                            R programming.</p>
+                        <div class="cert-footer">
+                            <span class="badge">Credential Verified</span>
+                        </div>
+                    </div>
+
+                    <div class="cert-card glass-card">
+                        <div class="cert-icon purple-glow"><i class="fa-solid fa-chalkboard-user"></i></div>
+                        <h3>NPTEL Certifications</h3>
+                        <p class="cert-org">Ministry of Education, India</p>
+                        <p class="cert-text">Completed coursework and national certifications in academic computer
+                            science disciplines.</p>
+                        <div class="cert-footer">
+                            <span class="badge">Credential Verified</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7: Resume Download Section -->
+        <section id="resume" class="section resume-section">
+            <div class="container">
+                <div class="resume-card glass-card">
+                    <div class="resume-graphics">
+                        <div class="resume-mockup">
+                            <div class="mock-header"></div>
+                            <div class="mock-line mock-line-lg"></div>
+                            <div class="mock-line mock-line-md"></div>
+                            <div class="mock-grid">
+                                <div class="mock-col">
+                                    <div class="mock-block"></div>
+                                    <div class="mock-block"></div>
+                                </div>
+                                <div class="mock-col">
+                                    <div class="mock-line"></div>
+                                    <div class="mock-line"></div>
+                                    <div class="mock-line"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="resume-content">
+                        <h2>Ready to collaborate?</h2>
+                        <p>Get a detailed overview of my academics, skills, and projects by downloading my professional
+                            curriculum vitae.</p>
+                        <a href="#" class="btn btn-primary btn-lg download-btn">
+                            <i class="fa-solid fa-file-arrow-down"></i>
+                            <span>Download Resume / CV</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 8: Contact -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Get In Touch</span>
+                    <h2 class="section-title">Contact</h2>
+                    <div class="header-line"></div>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-info glass-card">
+                        <h3>Let's build something together</h3>
+                        <p>I am open to internships, project collaborations, and full-time opportunities in AI, Data
+                            Science, and Machine Learning.</p>
+
+                        <div class="contact-details">
+                            <div class="contact-detail-item">
+                                <div class="icon-box purple-glow"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="detail-content">
+                                    <h4>Email</h4>
+                                    <a href="mailto:banavath.lahari@example.com">banavath.lahari@example.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-detail-item">
+                                <div class="icon-box blue-glow"><i class="fa-solid fa-map-location-dot"></i></div>
+                                <div class="detail-content">
+                                    <h4>Location</h4>
+                                    <span>Vijayawada, Andhra Pradesh, India</span>
+                                </div>
+                            </div>
+                            <div class="contact-detail-item">
+                                <div class="icon-box purple-glow"><i class="fa-solid fa-graduation-cap"></i></div>
+                                <div class="detail-content">
+                                    <h4>College</h4>
+                                    <span>Velagapudi Ramakrishna Siddhartha Engineering College</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-links">
+                            <a href="#" class="social-btn linkedin"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#" class="social-btn github"><i class="fa-brands fa-github"></i></a>
+                            <a href="#" class="social-btn envelope"><i class="fa-solid fa-envelope"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container glass-card">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <input type="text" id="form-name" required placeholder=" ">
+                                <label for="form-name">Full Name</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="form-email" required placeholder=" ">
+                                <label for="form-email">Email Address</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="form-subject" required placeholder=" ">
+                                <label for="form-subject">Subject</label>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="form-message" rows="5" required placeholder=" "></textarea>
+                                <label for="form-message">Message</label>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-full">
+                                <span>Send Message</span>
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2026 Banavath Lahari. All Rights Reserved.</p>
+            <p class="footer-subtext">Designed with <i class="fa-solid fa-heart text-red"></i>, built with HTML, CSS,
+                JavaScript, & Three.js</p>
+        </div>
+    </footer>
+
+    <!-- Three.js Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- Custom JS -->
+    <script src="main.js"></script>
+</body>
+
+</html>
